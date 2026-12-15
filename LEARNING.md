@@ -41,7 +41,9 @@
 |------|------------|-----------|---------|
 | 2026-12-16 | 开课：环境克隆、fork/progress 分支建立、摸底完成 | — | 路线待确认 |
 | 2026-12-16 | 确认采用推荐路线（裁剪版完整路线） | — | 待开第一课 |
+| 2026-12-16 | Phase 00/01 开发环境搭建（第一课，完成） | 高：前测 Q0、检查 Q1–Q3、后测 P2 全对，P1 一次纠偏后改对；三个要点未口述复述 | `.venv` 待创建；下次课抽查三要点 |
 
 ## 待反馈（课程内容问题）
 
 - `phases/00-setup-and-tooling/01-dev-environment/quiz.json`：只有 2 道 pre + 3 道 post，缺 3 道 check 题，与 AGENTS.md 的 1+3+2 契约不符；本课 3 道检查题由导师按内容补出。
+- `phases/01-math-foundations/01-linear-algebra-intuition/`：无 `docs/zh.md`，只有 `docs/en.md`（中英对照 + 中文解读内嵌）；本课按 `en.md` 教学。该课 `quiz.json` 同样只有 2 道 pre + 3 道 post，缺 3 道 check 题。
