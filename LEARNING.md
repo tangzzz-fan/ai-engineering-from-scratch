@@ -36,4 +36,4 @@
 
 ## 待反馈（课程内容问题）
 
-- （暂无）
+- `phases/00-setup-and-tooling/01-dev-environment/quiz.json`：只有 2 道 pre + 3 道 post，缺 3 道 check 题，与 AGENTS.md 的 1+3+2 契约不符；本课 3 道检查题由导师按内容补出。
