@@ -19,6 +19,14 @@
 - 路线：完整路线（裁剪版）—— Phase 00 → 01 → 02 → 03 → 07 → 10 → 09 → 11 → 13 → 14 → 15 → 16 → 12 → 17 → 19；04/05/06/08/18 降为选学
 - 第一课：`phases/00-setup-and-tooling/01-dev-environment/`
 
+### 环境与算力备注（2026-12-16）
+
+- 本机：macOS arm64（Apple Silicon）；`python3` 3.13.12（WorkBuddy 托管）；`uv` 0.13.6、`node` v22.23.4、`cargo` 1.100.0 已装；Julia 未装（可选）
+- `verify.py --route ml-foundations --show-later`：必需项 3/3 通过（Python、Git、NumPy）；Matplotlib / Jupyter / PyTorch / Julia 为 LATER，用到再装
+- 本机 PyTorch 加速后端用 MPS（Metal），无 CUDA；不要在 Mac 上安装 cuXXX wheel
+- 需要 CUDA 的训练（如 Phase 10 从零训练 LLM、Phase 12 部分多模态、Phase 19 重度训练）使用学员在魔塔社区的 GPU 时长作为云算力；凭据只放本地环境变量，不入仓
+- 课程 `.venv`（建议 `uv venv --python 3.12 .venv`）：待学员创建
+
 ### 贯穿项目
 
 | # | 项目 | 覆盖阶段 | 验收物 |
